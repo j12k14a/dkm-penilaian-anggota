@@ -1,0 +1,209 @@
+[
+  {
+    "id": "eval-1792499322766-910",
+    "memberId": 42,
+    "evaluatorId": null,
+    "evaluatorName": "Anonymous",
+    "evaluatorRole": "Anggota",
+    "evaluatorType": "LEADER",
+    "periodId": 1,
+    "period": "Tengah Periode 2026/2027",
+    "scores": {
+      "discipline": 5,
+      "ethics": 5,
+      "execution": 5,
+      "initiative": 5,
+      "teamwork": 5
+    },
+    "weightedScore": 100,
+    "qualitative": {
+      "strengths": "",
+      "improvements": ""
+    },
+    "createdAt": "2026-10-20T12:28:42.000Z"
+  },
+  {
+    "id": "eval-5",
+    "memberId": 5,
+    "evaluatorId": 3,
+    "evaluatorName": "Azmi Fairuz Habibi",
+    "evaluatorRole": "Ketua Umum DKM Paramadina",
+    "evaluatorType": "LEADER",
+    "periodId": 1,
+    "period": "Tengah Periode 2026/2027",
+    "scores": {
+      "discipline": 5,
+      "ethics": 5,
+      "execution": 5,
+      "initiative": 4,
+      "teamwork": 4
+    },
+    "weightedScore": 94,
+    "qualitative": {
+      "strengths": "Arsip surat menyurat, proposal, dan notulensi rapat tertata sangat tertib.",
+      "improvements": "Pastikan reminder agenda rapat dikirimkan H-2 sebelum hari H."
+    },
+    "createdAt": "2026-10-20T12:14:03.000Z"
+  },
+  {
+    "id": "eval-6",
+    "memberId": 7,
+    "evaluatorId": 3,
+    "evaluatorName": "Azmi Fairuz Habibi",
+    "evaluatorRole": "Ketua Umum DKM Paramadina",
+    "evaluatorType": "LEADER",
+    "periodId": 1,
+    "period": "Tengah Periode 2026/2027",
+    "scores": {
+      "discipline": 5,
+      "ethics": 5,
+      "execution": 5,
+      "initiative": 4,
+      "teamwork": 5
+    },
+    "weightedScore": 96,
+    "qualitative": {
+      "strengths": "Laporan arus kas masjid dan kepengurusan sangat transparan dan akuntabel.",
+      "improvements": "Otomatisasi pencatatan infaq jamaah dengan e-wallet dan QRIS."
+    },
+    "createdAt": "2026-10-20T12:14:03.000Z"
+  },
+  {
+    "id": "eval-7",
+    "memberId": 9,
+    "evaluatorId": 3,
+    "evaluatorName": "Azmi Fairuz Habibi",
+    "evaluatorRole": "Ketua Umum DKM Paramadina",
+    "evaluatorType": "LEADER",
+    "periodId": 1,
+    "period": "Tengah Periode 2026/2027",
+    "scores": {
+      "discipline": 5,
+      "ethics": 5,
+      "execution": 5,
+      "initiative": 5,
+      "teamwork": 4
+    },
+    "weightedScore": 96,
+    "qualitative": {
+      "strengths": "Kajian rutin dan program dakwah kampus berjalan istiqomah dan dirasakan manfaatnya.",
+      "improvements": "Perluas jangkauan dakwah ke mahasiswa lintas fakultas."
+    },
+    "createdAt": "2026-10-20T12:14:03.000Z"
+  },
+  {
+    "id": "eval-8",
+    "memberId": 28,
+    "evaluatorId": 3,
+    "evaluatorName": "Azmi Fairuz Habibi",
+    "evaluatorRole": "Ketua Umum DKM Paramadina",
+    "evaluatorType": "LEADER",
+    "periodId": 1,
+    "period": "Tengah Periode 2026/2027",
+    "scores": {
+      "discipline": 5,
+      "ethics": 5,
+      "execution": 5,
+      "initiative": 5,
+      "teamwork": 5
+    },
+    "weightedScore": 98,
+    "qualitative": {
+      "strengths": "Inovasi luar biasa dalam pengembangan web portal dan digitalisasi sistem DKM!",
+      "improvements": "Adakan pelatihan tech untuk pengurus divisi lain."
+    },
+    "createdAt": "2026-10-20T12:14:03.000Z"
+  },
+  {
+    "id": "eval-1",
+    "memberId": 1,
+    "evaluatorId": 3,
+    "evaluatorName": "Azmi Fairuz Habibi",
+    "evaluatorRole": "Ketua Umum DKM Paramadina",
+    "evaluatorType": "LEADER",
+    "periodId": 1,
+    "period": "Tengah Periode 2026/2027",
+    "scores": {
+      "discipline": 5,
+      "ethics": 5,
+      "execution": 5,
+      "initiative": 5,
+      "teamwork": 5
+    },
+    "weightedScore": 100,
+    "qualitative": {
+      "strengths": "Pengawasan dan evaluasi organisasi berjalan sangat objektif, transparan, dan terarah.",
+      "improvements": "Pertahankan ukhuwah dan komunikasi intensif antar divisi."
+    },
+    "createdAt": "2026-10-20T12:14:02.000Z"
+  },
+  {
+    "id": "eval-2",
+    "memberId": 2,
+    "evaluatorId": 1,
+    "evaluatorName": "Muhammad Syalky",
+    "evaluatorRole": "Badan Pengawas Organisasi",
+    "evaluatorType": "PEER",
+    "periodId": 1,
+    "period": "Tengah Periode 2026/2027",
+    "scores": {
+      "discipline": 5,
+      "ethics": 5,
+      "execution": 5,
+      "initiative": 5,
+      "teamwork": 4
+    },
+    "weightedScore": 96,
+    "qualitative": {
+      "strengths": "Ketelitian tinggi dalam memeriksa kelengkapan administrasi dan laporan pertanggungjawaban proker.",
+      "improvements": "Tingkatkan frekuensi supervisi langsung ke acara lapangan."
+    },
+    "createdAt": "2026-10-20T12:14:02.000Z"
+  },
+  {
+    "id": "eval-3",
+    "memberId": 3,
+    "evaluatorId": 1,
+    "evaluatorName": "Muhammad Syalky",
+    "evaluatorRole": "Badan Pengawas Organisasi",
+    "evaluatorType": "LEADER",
+    "periodId": 1,
+    "period": "Tengah Periode 2026/2027",
+    "scores": {
+      "discipline": 5,
+      "ethics": 5,
+      "execution": 5,
+      "initiative": 5,
+      "teamwork": 5
+    },
+    "weightedScore": 98,
+    "qualitative": {
+      "strengths": "Kepemimpinan sangat amanah, merangkul seluruh divisi dan menjaga marwah DKM.",
+      "improvements": "Perlu delegasi lebih banyak pada aspek teknis agar fokus ke arah strategis."
+    },
+    "createdAt": "2026-10-20T12:14:02.000Z"
+  },
+  {
+    "id": "eval-4",
+    "memberId": 4,
+    "evaluatorId": 3,
+    "evaluatorName": "Azmi Fairuz Habibi",
+    "evaluatorRole": "Ketua Umum DKM Paramadina",
+    "evaluatorType": "LEADER",
+    "periodId": 1,
+    "period": "Tengah Periode 2026/2027",
+    "scores": {
+      "discipline": 5,
+      "ethics": 5,
+      "execution": 5,
+      "initiative": 4,
+      "teamwork": 5
+    },
+    "weightedScore": 96,
+    "qualitative": {
+      "strengths": "Eksekusi operasional dan koordinasi internal pengurus sangat rapi dan cekatan.",
+      "improvements": "Jaga stamina dan kesehatan di tengah padatnya proker kampus."
+    },
+    "createdAt": "2026-10-20T12:14:02.000Z"
+  }
+]
